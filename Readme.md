@@ -61,7 +61,7 @@ Coming Soon
 
 ## Development
 
-2D Action RPG is developed using [game engine/framework], programmed in [programming language]. Contributions are welcome, whether it's bug fixes, feature enhancements, or optimizations.
+2D Action RPG is developed using Unity, programmed in C# . Contributions are welcome, whether it's bug fixes, feature enhancements, or optimizations.
 
 ## Credits
 
